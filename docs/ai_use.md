@@ -10,21 +10,19 @@
 
 | Tool | How we used it |
 |------|----------------|
-| Claude Code subagents if any | (see [Agent Setup](agent_setup.md)) |
+| Claude and Claude Code | Explaining concepts, brainstorming, and cleaning or optimizing code |
 | *(add others)* | |
 
-## AI inside the product
+## AI inside the project
+
+The Phase 1 RAG notebook (`p1_05_rag`) used these models. Phase 2 uses no AI in its outputs; the outreach question bank is hand-picked.
 
 | Component | Tool | Purpose |
 |-----------|------|---------|
-| Agentic RAG | LangGraph (exploring) | Retrieves guidance and drafts a cited next action |
-| LLM | TBD | Generates the draft |
-
-## Our commitments
-
-- AI agents do not write the report.
-- Every team member reviews and understands all code, no matter who ran the agent.
-- Every agent suggestion in the app requires human approval.
+| Embeddings | BAAI/bge-small-en-v1.5 (Hugging Face, runs locally) | Turns guidance passages into vectors for search |
+| Vector store | Chroma | Stores the passages and finds the closest matches |
+| Generator | gpt-oss-120b on Groq | Picks and words the outreach questions from the retrieved passages |
+| Judge | Gemini 3.5 Flash-Lite (Google AI Studio) | Grades retrieved passages for relevance and support |
 
 ## Log
 
