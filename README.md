@@ -1,4 +1,4 @@
-![Predicting Statin Discontinuation Risk](<Predicting statin discontinuation risk.png>)
+![Statin outreach healthcare analytics banner](<Statin outreach healthcare analytics banner.png>)
 
 **The Guardians of the Statinverse:** [Teammate 1], [Teammate 2], [Teammate 3], [Teammate 4]
 
