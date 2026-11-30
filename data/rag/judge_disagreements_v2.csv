@@ -1,0 +1,108 @@
+﻿query,chunk_id,passage,final_label,judge_label_v2,judge_reason_v2
+patient says the statin copay is too expensive,05_aha_2019_statin_safety.pdf-3,"Abstract—One in 4 Americans >40 years of age takes a statin to reduce the risk of myocardial infarction, ischemic stroke, and 
+other complications of atherosclerotic disease. The most effective statins produce a mean reduction in low-density lipoprotein 
+cholesterol of 55% to 60% at the maximum dosage, and 6 of the 7 marketed statins are available in generic form, which makes 
+them affordable for most patients. Primarily using data from randomized controlled trials, supplemented with observational data 
+where necessary, this scientific statement provides a comprehensive review of statin safety and tolerability. The review covers 
+the general patient population, as well as demographic subgroups, including the elderly, children, pregnant women, East Asians, 
+and patients with specific conditions such as chronic disease of the kidney and liver, human immunodeficiency viral infection,",1,0,"The passage discusses statin safety, tolerability, and general affordability, but does not provide actionable details or reasons related to specific copay expenses that a coordinator could use to question a patient facing high costs."
+"older adult with diabetes, high blood pressure, and arthritis managing many medicines",03_who_2003_adherence_long_term_therapies.pdf-131,"countries (11,12).
+This demographic transition has led to an increased prevalence of chronic illnesses that are particularly
+common in the elderly.These include Alzheimer disease, Parkinson disease, depression, diabetes, con-
+gestive heart failure, coronary artery disease, glaucoma, osteoarthritis, osteoporosis and others.
+Many elderly patients present with multiple chronic diseases, which require complex long-term treat-
+ment to prevent frailty and disability. Furthermore, the elderly are the greatest consumers of prescrip-
+tion drugs. In developed countries, people over 60 years old consume approximately 50% of all pre-
+scription medicines (as much as three times more per capita than the general population) and are
+responsible for 60% of medication-related costs even though they represent only 12% to 18% of the
+population in these countries (13).
+Adherence to treatments is essential to the well-being of elderly patients, and is thus a critically impor-",1,0,The passage provides general background information on chronic illness and medication consumption in the elderly but does not address the specific barriers or reasons related to stopping statin medication for a patient managing multiple conditions.
+patient keeps forgetting to refill the statin,12_statin_adherence_interventions_review.pdf-31,"reminder letter if patients are due or 
+overdue for a statin refill
+Usual care
+12 months
+NR for partici­
+pants over 65
+AAA = Abdominal Aortic Aneurysm, ACEI = Angiotensin-converting enzyme inhibitors, ARB = Angiotensin II receptor blockers, CAD = Coronary Artery Disease, CVD = cardiovascular disease, CWA = Comprehensive Wellness 
+Assessment, IVR = Interactive voice recognition, IVR + = Interactive voice recognition with a personalized reminder letter MPR = Medication possession ratio, NHS = National Health Service, NR = Not reported, NSTEMI = Non-
+ST-elevation myocardial infarction, PAD = Peripheral Artery Disease, PDC = Proportion of days covered, STEMI = ST-elevation myocardial infarction, y.o. = years old
+Table 1  (continued)
+Author/year
+Intervention
+Control
+Duration
+Retention rate",1,0,The passage only lists a study intervention involving reminder letters and abbreviations without providing information or background on why patients forget to refill their statins.
+patient filled the statin once and never refilled it,05_aha_2019_statin_safety.pdf-76,"treatment because of adverse events considered statin related. 
+Of these, 6579 (59%) were rechallenged, and in them, some 
+form of statin treatment could be restored in >90%.6 Of these, 
+2721 were rechallenged with the same statin, and 2568 were 
+taking a statin 12 months after the original statin-related event. 
+At 12 months, 1295 patients were taking the same statin, and 
+of these, 996 were taking the original statin at the same or a 
+higher dose. Only 153 patients were not taking a statin. Of 
+the 6579 patients who were rechallenged, 3858 patients were 
+rechallenged with a different statin, and 3496 were taking any 
+statin at 12 months. A total of 362 patients were not taking any 
+statin at 12 months. Therefore, only 515 (7.8%) of the 6579 
+rechallenged patients were not taking a statin at 12 months.
+During rechallenge, patients are likely to believe, quite 
+reasonably, that their symptoms are caused by the statin, espe-",1,0,"The passage discusses statin rechallenge after adverse events, whereas the query addresses primary non-adherence (filling once and never refilling), which represents a different barrier."
+patient filled the statin once and never refilled it,04_nla_2022_statin_intolerance.pdf-22,"patients with high cholesterol who had taken a statin within 
+the past two years and experienced at least one statin- 
+associated symptom within the prior six months. 22 Of the 
+survey participants, a total of 332 individuals (22.1%) re- 
+ported having discontinued statin therapy; the main reasons 
+given for discontinuation were due to being bothered by, or 
+intolerant of, side effects. Those who had discontinued statin 
+therapy also reported experiencing more severe symptoms, 
+which were predominantly musculoskeletal in nature, than 
+those who continued to take a statin. The STATE survey was 
+designed to assess patient experiences with statin therapy and 
+did not account for whether the symptoms that led to discon- 
+tinuation were truly related to the pharmacologic effects of 
+statin therapy or only perceived to be so. Also, data from the 
+STATE survey cannot be used to estimate the prevalence of 
+statin intolerance in clinical practice but do support the view",1,0,"The query describes a patient who filled a statin once and never refilled it (initial non-adherence/primary non-fulfillment), whereas the passage discusses patients who took statins and later discontinued them due to side effects."
+patient filled the statin once and never refilled it,05_aha_2019_statin_safety.pdf-77,"During rechallenge, patients are likely to believe, quite 
+reasonably, that their symptoms are caused by the statin, espe-
+cially when they resolve after stopping the statin and then recur 
+on rechallenge. In a typical scenario, a clinician prescribes a 
+statin and appropriately warns a patient of the possibility of 
+myopathy. The patient returns with reports of muscle symp-
+toms with no obvious new cause, and the symptoms resolve 
+on stopping the statin. The clinician typically rechallenges the 
+patient with a lower dose of the same statin or with a differ-
+ent statin, an approach that is often but not always success-
+ful.6 SAMS that reoccur during rechallenge might convince 
+the patient and sometimes the clinician that the symptoms are 
+indeed caused by the statin. However, because the rechallenge 
+is not usually double-blind in the clinic, a positive rechallenge 
+does not demonstrate unequivocally that the symptoms are",1,0,The passage discusses statin rechallenge and myopathy symptoms rather than addressing the barrier of a patient filling a statin once and never refilling it.
+patient who rates their mental health as poor is having trouble keeping up with daily medicines,03_who_2003_adherence_long_term_therapies.pdf-733,"administration); younger adolescents (SMBG);
+males (adherence to physical activity); females
+(adherence to diet); social support; family support
+(–) Long distance from treatment setting; under
+60 years old; teenagers; poverty; illiteracy; unwill-
+ingness to pay the cost of medicines; high cost
+of medications; local beliefs or beliefs about the
+origin of illness
+(+) Elderly patients (over 60 years old); children
+from family reporting less parental education;
+non-English speaking in an English-speaking
+community; lower income; recent immigrants
+(–) Health care providers’lack of knowledge 
+and training in treatment management and/or
+an inadequate understanding of the disease;
+short consultations; lack of training in changing
+behaviours of nonadherent patients 
+(–) lack of knowledge of health professionals
+about pain management; ' inadequate under-
+standing of drug dependence by health profes-
+sionals; health professionals' fears of investiga-",0,1,"The passage discusses factors related to medication adherence, including social and family support which can be used to address difficulties keeping up with daily medicines."
+patient feels fine and doesn't think they need the statin anymore,05_aha_2019_statin_safety.pdf-3,"Abstract—One in 4 Americans >40 years of age takes a statin to reduce the risk of myocardial infarction, ischemic stroke, and 
+other complications of atherosclerotic disease. The most effective statins produce a mean reduction in low-density lipoprotein 
+cholesterol of 55% to 60% at the maximum dosage, and 6 of the 7 marketed statins are available in generic form, which makes 
+them affordable for most patients. Primarily using data from randomized controlled trials, supplemented with observational data 
+where necessary, this scientific statement provides a comprehensive review of statin safety and tolerability. The review covers 
+the general patient population, as well as demographic subgroups, including the elderly, children, pregnant women, East Asians, 
+and patients with specific conditions such as chronic disease of the kidney and liver, human immunodeficiency viral infection,",1,0,"The passage provides a general review of statin safety and tolerability from clinical trials and observational data, but it does not address the specific barrier of a patient feeling fine and believing they no longer need the medication."

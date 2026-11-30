@@ -1,0 +1,213 @@
+﻿query,chunk_id,passage,final_label,judge_label,judge_reason
+patient says the statin copay is too expensive,05_aha_2019_statin_safety.pdf-3,"Abstract—One in 4 Americans >40 years of age takes a statin to reduce the risk of myocardial infarction, ischemic stroke, and 
+other complications of atherosclerotic disease. The most effective statins produce a mean reduction in low-density lipoprotein 
+cholesterol of 55% to 60% at the maximum dosage, and 6 of the 7 marketed statins are available in generic form, which makes 
+them affordable for most patients. Primarily using data from randomized controlled trials, supplemented with observational data 
+where necessary, this scientific statement provides a comprehensive review of statin safety and tolerability. The review covers 
+the general patient population, as well as demographic subgroups, including the elderly, children, pregnant women, East Asians, 
+and patients with specific conditions such as chronic disease of the kidney and liver, human immunodeficiency viral infection,",1,0,"While the query concerns statin affordability and copays, the passage only briefly mentions that generics make statins affordable for most patients and does not provide reasons patients stop medication, background on cost concerns, or points for a care coordinator to ask about."
+"older adult with diabetes, high blood pressure, and arthritis managing many medicines",03_who_2003_adherence_long_term_therapies.pdf-131,"countries (11,12).
+This demographic transition has led to an increased prevalence of chronic illnesses that are particularly
+common in the elderly.These include Alzheimer disease, Parkinson disease, depression, diabetes, con-
+gestive heart failure, coronary artery disease, glaucoma, osteoarthritis, osteoporosis and others.
+Many elderly patients present with multiple chronic diseases, which require complex long-term treat-
+ment to prevent frailty and disability. Furthermore, the elderly are the greatest consumers of prescrip-
+tion drugs. In developed countries, people over 60 years old consume approximately 50% of all pre-
+scription medicines (as much as three times more per capita than the general population) and are
+responsible for 60% of medication-related costs even though they represent only 12% to 18% of the
+population in these countries (13).
+Adherence to treatments is essential to the well-being of elderly patients, and is thus a critically impor-",1,0,"While it discusses elderly patients and multiple chronic illnesses, it does not address specific barriers to statin adherence or provide points for a clinician to ask the patient about regarding medication cessation."
+patient keeps forgetting to refill the statin,12_statin_adherence_interventions_review.pdf-31,"reminder letter if patients are due or 
+overdue for a statin refill
+Usual care
+12 months
+NR for partici­
+pants over 65
+AAA = Abdominal Aortic Aneurysm, ACEI = Angiotensin-converting enzyme inhibitors, ARB = Angiotensin II receptor blockers, CAD = Coronary Artery Disease, CVD = cardiovascular disease, CWA = Comprehensive Wellness 
+Assessment, IVR = Interactive voice recognition, IVR + = Interactive voice recognition with a personalized reminder letter MPR = Medication possession ratio, NHS = National Health Service, NR = Not reported, NSTEMI = Non-
+ST-elevation myocardial infarction, PAD = Peripheral Artery Disease, PDC = Proportion of days covered, STEMI = ST-elevation myocardial infarction, y.o. = years old
+Table 1  (continued)
+Author/year
+Intervention
+Control
+Duration
+Retention rate",1,0,"The passage only mentions a reminder letter intervention and does not provide questions, reasons for stopping, or clinical background for care coordinators to ask patients."
+patient keeps forgetting to refill the statin,05_aha_2019_statin_safety.pdf-72,"clearly discernible, it is reasonable to recommend a “statin 
+holiday” for 1 to 2 weeks and determine whether symptoms 
+resolve. If so, it can be difficult for both clinicians and patients 
+to believe the symptoms are not caused by the statin. A suc-
+cessful rechallenge without symptoms would provide evi-
+dence that the initial SAMS were unrelated to statin therapy, 
+but sometimes the symptoms recur with each rechallenge. 
+Although SAMS can usually be explained by patient expecta-
+tions of harm, as discussed previously, the symptoms are real 
+and can be severe. SAMS are a common cause of stopping 
+statins and a barrier that impedes long-term adherence.10 As 
+expected, discontinuation is strongly associated in observa-
+tional studies with higher cardiovascular event rates.101
+When a patient reports muscle symptoms, the possibility 
+of an adverse statin drug interaction should be borne in mind 
+and dealt with, as addressed elsewhere in this statement (see",0,1,"The passage discusses statin-associated muscle symptoms (SAMS) as a common reason patients stop statins, providing a known concern and fact for a care coordinator or pharmacist to check with the patient."
+patient keeps forgetting to refill the statin,12_statin_adherence_interventions_review.pdf-37,"on statin adherence. More specifically, Derose et al. [36] 
+reported that providing educational information and an 
+encouraging prompt to patients who recently received a 
+statin prescription had a positive effect on the propor­
+tion of statin dispensation in individuals over 70 years old 
+(OR = 2.32 [1.70–3.18]). Similarly, results from Vollmer et 
+al. [35] showed that an interactive voice-recognition calls 
+with or without personalized reminder letters in patients 
+aged 71 years or older that were due or overdue for a statin 
+refill also had a positive effect on patient adherence. More 
+specifically, they showed that combining the call with a 
+personalized letter showed a greater increase in PDC 
+(+ 3.5% [1.2-5.8%]) than without (+ 2.9% [0.6-5.1%]) when 
+compared to usual care [35].
+Discussion
+In the present review, we identified five RTCs [27, 31, 33, 
+35, 36], five cohort studies [25, 26, 28, 30, 32] and two 
+quasi-experimental studies [29, 34] published between",1,0,"While the passage discusses statin adherence and interventions like reminder letters, it does not provide specific reasons, facts, or concerns for coordinators or pharmacists to ask patients who keep forgetting to refill their medication."
+patient who rates their mental health as poor is having trouble keeping up with daily medicines,03_who_2003_adherence_long_term_therapies.pdf-733,"administration); younger adolescents (SMBG);
+males (adherence to physical activity); females
+(adherence to diet); social support; family support
+(–) Long distance from treatment setting; under
+60 years old; teenagers; poverty; illiteracy; unwill-
+ingness to pay the cost of medicines; high cost
+of medications; local beliefs or beliefs about the
+origin of illness
+(+) Elderly patients (over 60 years old); children
+from family reporting less parental education;
+non-English speaking in an English-speaking
+community; lower income; recent immigrants
+(–) Health care providers’lack of knowledge 
+and training in treatment management and/or
+an inadequate understanding of the disease;
+short consultations; lack of training in changing
+behaviours of nonadherent patients 
+(–) lack of knowledge of health professionals
+about pain management; ' inadequate under-
+standing of drug dependence by health profes-
+sionals; health professionals' fears of investiga-",0,1,"The passage discusses factors related to medication adherence and barriers such as social support and socioeconomic challenges, which are relevant to a patient struggling with daily medicines."
+patient who rates their mental health as poor is having trouble keeping up with daily medicines,03_who_2003_adherence_long_term_therapies.pdf-291,"about pain management; inadequate under-
+standing of drug dependence by health profes-
+sionals (5); health professionals’fears of investi-
+gation or sanction (19); poor delivery of care
+education to the patient (20); poor delivery of
+care education to family and caregivers (20);
+reluctance of health professionals to prescribe
+opioids for use at home (20)
+(+) Good relationship between patient and
+physician (14)
+(–) Nature of the patient’s illness; poor under-
+standing of the disease and its symptoms
+(–) Complex treatment regimens; taking too
+many tablets (9); frequency of dose; having no
+treatment instructions (9); misunderstanding
+instructions about how to take the drugs (9);
+bad tasting medication; adverse effects of treat-
+ment (9); inadequate treatment doses; perceived
+ineffectiveness (9) unnecessary duplicate pre-
+scribing (9)
+(+) Monotherapy with simple dosing schedules (9)
+(–) Forgetfulness (9); misconceptions about pain
+(11,12); difficulty in taking the preparation as pre-",0,1,"The passage discusses medication adherence barriers such as complex regimens, forgetfulness, and difficulty taking preparations, which are closely related to the patient's trouble keeping up with daily medicines."
+patient who rates their mental health as poor is having trouble keeping up with daily medicines,03_who_2003_adherence_long_term_therapies.pdf-426,"(+) Monotherapy with simple dosing schedules (2)
+(–) Disbelief of the diagnosis (16,22);refusal to take
+medication (34);delusional thinking (16,31);
+inconvenience of treatment (21,34);denial of diag-
+nosis (21,34);lifestyle and health beliefs;parental
+worry about child’s health (29);behavioural restric-
+tions placed on child to protect his/her health (29);
+fear of addiction (20);doubting the diagnosis (20);
+uncertainty about the necessity for drugs (20);anx-
+iety over the complexity of the drug regimen (20);
+feeling stigmatized by the epilepsy (20);not feel-
+ing that it is important to take medications (20).
+(+) Parent and child satisfaction with medical
+care (29); not feeling stigmatized by the epilepsy
+(20); feeling that it is important to take medica-
+tions(20); high levels of stressful life events (14).
+Assessment of social and career needs (3)
+A regular, uninterrupted supply of medicines in
+developing countries (33); good patient–physi-",1,0,The passage discusses barriers related to epilepsy and pediatric care rather than statin medications or general daily medication adherence for patients with poor mental health.
+patient who rates their mental health as poor is having trouble keeping up with daily medicines,03_who_2003_adherence_long_term_therapies.pdf-425,"beliefs or beliefs about the origin of illness (6,27).
+(+) Elderly patients (over 60 years old) (20); chil-
+dren from family reporting less parental educa-
+tion (14); non-English speaking in an English-
+speaking community (14); lower income (14);
+recent immigrants (14).
+(–) Inadequate or non-existent reimbursement
+by health insurance plans (19); irregular or poor
+drug supply (27); lack of free medicine supplies
+(33); poorly developed health services (27);
+lack of education about AEDs (21,26,34,35).
+(+) Good relationship between patient and
+physician (20)
+(–) Forgetfulness (6); memory deficits (12);
+duration, and previous treatment failures (14);
+high frequency of seizures (14).
+(–) Complex treatment regimens (3); misunder-
+standing instructions about how to take the
+drugs (6,12,20,23,26); adverse effects of treat-
+ment (6,9,16,20–23,27).
+(+) Monotherapy with simple dosing schedules (2)
+(–) Disbelief of the diagnosis (16,22);refusal to take
+medication (34);delusional thinking (16,31);",0,1,"The passage lists forgetfulness and memory deficits as barriers to medication adherence, which closely relates to the query about trouble keeping up with daily medicines."
+patient feels fine and doesn't think they need the statin anymore,05_aha_2019_statin_safety.pdf-72,"clearly discernible, it is reasonable to recommend a “statin 
+holiday” for 1 to 2 weeks and determine whether symptoms 
+resolve. If so, it can be difficult for both clinicians and patients 
+to believe the symptoms are not caused by the statin. A suc-
+cessful rechallenge without symptoms would provide evi-
+dence that the initial SAMS were unrelated to statin therapy, 
+but sometimes the symptoms recur with each rechallenge. 
+Although SAMS can usually be explained by patient expecta-
+tions of harm, as discussed previously, the symptoms are real 
+and can be severe. SAMS are a common cause of stopping 
+statins and a barrier that impedes long-term adherence.10 As 
+expected, discontinuation is strongly associated in observa-
+tional studies with higher cardiovascular event rates.101
+When a patient reports muscle symptoms, the possibility 
+of an adverse statin drug interaction should be borne in mind 
+and dealt with, as addressed elsewhere in this statement (see",0,1,"The passage discusses statin-associated muscle symptoms (SAMS) and patient expectations of harm as common barriers to long-term adherence, which relates to patients questioning the need for their medication."
+patient feels fine and doesn't think they need the statin anymore,05_aha_2019_statin_safety.pdf-3,"Abstract—One in 4 Americans >40 years of age takes a statin to reduce the risk of myocardial infarction, ischemic stroke, and 
+other complications of atherosclerotic disease. The most effective statins produce a mean reduction in low-density lipoprotein 
+cholesterol of 55% to 60% at the maximum dosage, and 6 of the 7 marketed statins are available in generic form, which makes 
+them affordable for most patients. Primarily using data from randomized controlled trials, supplemented with observational data 
+where necessary, this scientific statement provides a comprehensive review of statin safety and tolerability. The review covers 
+the general patient population, as well as demographic subgroups, including the elderly, children, pregnant women, East Asians, 
+and patients with specific conditions such as chronic disease of the kidney and liver, human immunodeficiency viral infection,",1,0,"The passage discusses statin safety, tolerability, and demographics in a broad scientific overview, but it does not address the specific barrier of a patient feeling fine and not wanting the medication anymore, nor does it provide targeted talking points for that scenario."
+patient feels fine and doesn't think they need the statin anymore,01_acc_aha_2026_dyslipidemia_guideline.pdf-388,"A meta-analysis of individual participant data from 28
+RCTs found that only 8% of participants in trials of
+preventive statin therapy were aged $75 years, and
+statin therapy in this group produced a 13% RRR in
+major vascular events per 1.0 mmol/L (38.7 mg/dL)
+reduction in LDL-C, with reductions driven by fewer
+major
+coronary
+events
+but
+not
+overall
+mortality,
+Recommendations for Older Adults
+Referenced studies that support recommendations are
+summarized in the Evidence Table.
+COR
+LOE
+RECOMMENDATIONS
+1
+C-EO
+1. In older adults, the benefit-risk dis-
+cussion should include patient pri-
+orities, functional status,
+multimorbidity, frailty, poly-
+pharmacy, and life expectancy, and
+should not be based solely on chro-
+nological age when considering the
+decision to discontinue LLT.1-3
+2b
+B-NR
+2. In adults aged >75 years with an
+estimated life expectancy of at least
+2.5 years, it may be reasonable to
+initiate moderate-intensity statin
+therapy after a clinician–patient",1,0,"The passage discusses guidelines for statin use in older adults based on age, life expectancy, and comorbidities, rather than addressing the specific patient barrier of feeling fine and questioning the ongoing need for the medication."
