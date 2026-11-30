@@ -1,14 +1,10 @@
 ![Statin outreach healthcare analytics banner](<Statin outreach healthcare analytics banner.png>)
 
-University of Michigan. Master of Applied Data Science Capstone (SIADS 699)
+**University of Michigan. Master of Applied Data Science. SIADS 699 Capstone**<br>
 **The Guardians of the Statinverse:** [Maria Febus], [Christopher Halvonik], [Joseph Ferry], [Zhiwei Huang]
 
 
-
 A population-level study of which factors are associated with stopping statins in U.S. adults, and how those findings can shape the questions health plans ask in outreach to higher-risk groups.
-
-> ⚠️ **Prototype** for the University of Michigan Master of Applied Data Science capstone (SIADS 699).
-> Not for clinical or coverage decisions.
 
 ---
 
