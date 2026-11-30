@@ -1,8 +1,9 @@
 ![Statin outreach healthcare analytics banner](<Statin outreach healthcare analytics banner.png>)
 
-**The Guardians of the Statinverse:** [Teammate 1], [Teammate 2], [Teammate 3], [Teammate 4]
+University of Michigan. Master of Applied Data Science Capstone (SIADS 699)
+**The Guardians of the Statinverse:** [Maria Febus], [Christopher Halvonik], [Joseph Ferry], [Zhiwei Huang]
 
-# Statin Discontinuation in MEPS: Who Stops, and What Should Health Plans Ask?
+
 
 A population-level study of which factors are associated with stopping statins in U.S. adults, and how those findings can shape the questions health plans ask in outreach to higher-risk groups.
 
