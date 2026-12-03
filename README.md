@@ -104,8 +104,8 @@ We use public **MEPS (Medical Expenditure Panel Survey)** data from the Agency f
 
 ## Requirements
 
-- Python 3.10+ *(TODO: confirm version with team)*
-- Packages listed in `requirements.txt`. The Phase 2 inference notebook uses pandas, NumPy, statsmodels, pyreadstat, and matplotlib.
+- Python 3.11 (3.12 also works). Python 3.13 or newer will not install.
+- Packages listed in requirements.txt. The Phase 2 inference notebook uses pandas, NumPy, statsmodels, pyreadstat, and matplotlib.
 
 Check your Python version:
 
