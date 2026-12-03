@@ -1,0 +1,5 @@
+variable,label,odds_ratio,ci_lower,ci_upper,p_value,events
+RACETHX_round_1,Race: Non-Hispanic Black (vs Non-Hispanic White),2.5572,1.2612,5.1851,0.0092,24
+RACETHX_round_1,Race: Non-Hispanic Asian (vs Non-Hispanic White),3.1673,1.2601,7.9615,0.0142,6
+RACETHX_round_1,Race: Non-Hispanic Other/Multiple (vs Non-Hispanic White),2.1771,0.4803,9.8674,0.313,3
+RACETHX_round_1,Race: Hispanic (vs Non-Hispanic White),0.9106,0.4352,1.9053,0.8037,22

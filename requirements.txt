@@ -2,6 +2,7 @@
 # Lets pip find the smaller CPU-only PyTorch (needed by sentence-transformers):
 --extra-index-url https://download.pytorch.org/whl/cpu
 
+# Phase 1 RAG (p1_05_rag)
 # Loading and chunking
 langchain-core==1.6.9
 langchain-text-splitters==1.1.3
@@ -26,10 +27,9 @@ pandas==2.1.4              # Deepnote's toolkit requires pandas < 2.2
 scikit-learn==1.9.1
 python-dotenv==1.2.4
 pyreadstat>=1.2
-streamlit>=1.49,<2
 
-# Analysis and modeling (notebooks 02, p1_03, p1_04, p1_04b, p2_03)
-numpy
+# Analysis and modeling (notebooks 02, p1_03, p1_04, p1_04b, p2_03, p2_04)
+numpy<2                    # pandas 2.1.4 needs NumPy 1.x
 scipy
 statsmodels                # survey-weighted logistic regression (p2_03)
 xgboost                    # Phase 1 models
