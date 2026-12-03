@@ -56,7 +56,8 @@ Phase 1 work stays in the repo for transparency.
 ├── notebooks/      ← Jupyter notebooks, numbered in run order
 ├── report/         ← final report
 ├── results/        ← metrics and charts
-│   └── inference/  ← Phase 2 inference outputs
+│   ├── inference/  ← Phase 2 inference outputs
+│   └── health_equity/ ← Phase 2 health equity outputs
 └── src/            ← Python scripts (MEPS download and cohort build)
 ```
 
@@ -75,6 +76,7 @@ Shared notebooks run first.
 | p1_04b_explainability_fairness | Phase 1: SHAP drivers and fairness checks |
 | p1_05_rag | Phase 1: RAG pipeline, retrieval evaluation, and LLM judge |
 | p2_03_inference_model | Phase 2: survey-weighted logistic regression; writes `results/inference/` |
+| p2_04_health_equity_analysis | Phase 2: survey-weighted discontinuation rates by race/ethnicity, sex, age and insurance, adjusted race odds ratios from the final weighted model, and a literature comparison; writes `results/health_equity/` |
 
 ## Data
 
@@ -130,6 +132,7 @@ python --version
    - `notebooks/01_run_pipeline.ipynb` runs the MEPS download, person-round linkage, and cohort/label scripts, then shows their summary outputs.
    - `notebooks/02_eda.ipynb` explores the cohort.
    - `notebooks/p2_03_inference_model.ipynb` fits the inference model and writes the results.
+   - `notebooks/p2_04_health_equity_analysis.ipynb` estimates weighted rates by group and compares them with the adjusted odds ratios and published findings. Run `p2_03` first: it needs `results/inference/inference_odds_ratios.csv`.
 
 ---
 
@@ -143,6 +146,15 @@ The Phase 2 outputs are in `results/inference/`:
 | `subpopulation_drivers.csv` | The higher-discontinuation groups that outreach can target |
 | `subgroup_summary.csv` | Weighted % discontinued by subgroup, with odds ratios where available |
 | `question_bank.csv` | 15 outreach questions (5 per driver), each with a cited source and an escalation note |
+
+The health equity outputs are in `results/health_equity/`:
+
+| File | What it holds |
+|------|---------------|
+| `weighted_subgroup_rates.csv` | Survey-weighted % discontinued with 95% CIs by race/ethnicity, sex, age and insurance, with small groups flagged |
+| `adjusted_race_odds_ratios.csv` | Race odds ratios vs Non-Hispanic White from the final weighted model, with event counts |
+| `literature_comparison.csv` | Direction of our adjusted associations compared with published findings |
+| `*_rates.png`, `adjusted_race_forest.png`, `race_disparities_two_panel.png` | Charts of the rates and odds ratios above |
 
 A full write-up will be in the final report.
 
