@@ -1,0 +1,38 @@
+variable,label,odds_ratio_unweighted,ci_lower_unweighted,ci_upper_unweighted,p_value_unweighted,significant
+RACETHX_round_1,Race: Non-Hispanic Black (vs Non-Hispanic White),2.6609,1.5156,4.6717,0.0007,True
+MNHLTH_round_1,Mental health: Good (vs Excellent),3.0913,1.5457,6.1827,0.0014,True
+MNHLTH_round_1,Mental health: Fair (vs Excellent),3.1482,1.2954,7.6508,0.0114,True
+INS_round_1,Insured: No (vs Yes),3.1006,1.1987,8.02,0.0196,True
+single_fill,Only one statin fill in rounds 1-2,1.9304,1.0884,3.4237,0.0245,True
+distinct_drug_count_round_2,"Different medications, round 2",0.8708,0.7687,0.9864,0.0296,True
+rx_purchase_count_round_2,"Prescription fills (all drugs), round 2",1.0327,1.0029,1.0633,0.0313,True
+RTHLTH_round_1,Physical health: Fair (vs Excellent),0.3787,0.149,0.9629,0.0414,True
+rx_purchase_count_round_1,"Prescription fills (all drugs), round 1",1.0344,0.9937,1.0768,0.0986,False
+RTHLTH_round_1,Physical health: Good (vs Excellent),0.507,0.2255,1.1402,0.1004,False
+MNHLTH_round_1,Mental health: Poor (vs Excellent),3.3003,0.717,15.1919,0.1253,False
+HIDEG_round_1,Highest degree: GED (vs No degree),0.3746,0.0988,1.4201,0.1487,False
+RACETHX_round_1,Race: Non-Hispanic Asian (vs Non-Hispanic White),1.9509,0.7268,5.2362,0.1846,False
+statin_purchase_count_round_2,Statin fills in round 2,0.8712,0.7084,1.0714,0.1915,False
+distinct_drug_count_round_1,"Different medications, round 1",0.9244,0.8123,1.0519,0.2329,False
+AGE_round_1,Age,0.9846,0.9596,1.0102,0.2365,False
+SEX_round_1,Sex: Female (vs Male),0.7869,0.508,1.2191,0.2833,False
+statin_purchase_count_round_1,Statin fills in round 1,0.8741,0.6814,1.1211,0.2892,False
+RTHLTH_round_1,Physical health: Poor (vs Excellent),0.5549,0.1803,1.7076,0.3044,False
+MCARE_round_1,Medicare: No (vs Yes),1.3768,0.7107,2.667,0.3433,False
+RACETHX_round_1,Race: Non-Hispanic Other/Multiple (vs Non-Hispanic White),1.8184,0.5044,6.5558,0.3608,False
+statin_rx_cost_round_1,"Statin out-of-pocket cost, round 1",1.004,0.9951,1.0131,0.3772,False
+RTHLTH_round_1,Physical health: Very good (vs Excellent),0.7057,0.325,1.5322,0.3782,False
+EDUCYR_round_1,Years of education,0.9484,0.837,1.0746,0.4058,False
+HIDEG_round_1,Highest degree: Doctorate (vs No degree),0.3561,0.0305,4.1519,0.4099,False
+MNHLTH_round_1,Mental health: Very good (vs Excellent),1.3201,0.6564,2.6552,0.436,False
+RACETHX_round_1,Race: Hispanic (vs Non-Hispanic White),1.2382,0.6482,2.3655,0.5177,False
+statin_rx_cost_round_2,"Statin out-of-pocket cost, round 2",0.9976,0.9901,1.0051,0.533,False
+HIDEG_round_1,Highest degree: Master's (vs No degree),1.5565,0.3777,6.4149,0.5403,False
+MCAID_round_1,Medicaid: No (vs Yes),0.8101,0.4065,1.6144,0.5495,False
+PMEDIN_round_1,Rx coverage: No (vs Yes),1.2528,0.5071,3.0952,0.6253,False
+active_condition_count_round_1,"Active medical conditions, round 1",1.0253,0.8927,1.1776,0.7236,False
+HIDEG_round_1,Highest degree: Other degree (vs No degree),1.1689,0.3759,3.6351,0.7875,False
+PRIVAT_round_1,Private insurance: No (vs Yes),0.8889,0.3598,2.196,0.7986,False
+HIDEG_round_1,Highest degree: Bachelor's (vs No degree),1.124,0.3106,4.0672,0.8586,False
+HIDEG_round_1,Highest degree: High school diploma (vs No degree),0.9279,0.4013,2.1457,0.8611,False
+active_condition_count_round_2,"Active medical conditions, round 2",0.9989,0.886,1.1262,0.9858,False

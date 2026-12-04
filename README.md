@@ -143,9 +143,11 @@ The Phase 2 outputs are in `results/inference/`:
 | File | What it holds |
 |------|---------------|
 | `inference_odds_ratios.csv` | Adjusted odds ratios, 95% confidence intervals, and p-values for each factor |
-| `subpopulation_drivers.csv` | The higher-discontinuation groups that outreach can target |
+| `inference_odds_ratios_unweighted.csv` | The same table from the unweighted model, for the robustness check |
+| `subpopulation_drivers.csv` | The higher-discontinuation groups used to organize the outreach questions |
 | `subgroup_summary.csv` | Weighted % discontinued by subgroup, with odds ratios where available |
 | `question_bank.csv` | 15 outreach questions (5 per driver), each with a cited source and an escalation note |
+| `significant_odds_ratios.png`, `weighted_vs_unweighted_odds_ratios.png` | Charts of the significant adjusted odds ratios, and of weighted vs unweighted odds ratios |
 
 The health equity outputs are in `results/health_equity/`:
 
@@ -154,9 +156,21 @@ The health equity outputs are in `results/health_equity/`:
 | `weighted_subgroup_rates.csv` | Survey-weighted % discontinued with 95% CIs by race/ethnicity, sex, age and insurance, with small groups flagged |
 | `adjusted_race_odds_ratios.csv` | Race odds ratios vs Non-Hispanic White from the final weighted model, with event counts |
 | `literature_comparison.csv` | Direction of our adjusted associations compared with published findings |
-| `*_rates.png`, `adjusted_race_forest.png`, `race_disparities_two_panel.png` | Charts of the rates and odds ratios above |
+| `*_rates.png`, `adjusted_race_forest.png`, `race_disparities_two_panel.png` | Charts of the rates and odds ratios above (`mental_health_and_race_rates.png` also uses the mental health rates from `results/inference/`) |
+| `findings_to_questions.png` | Presentation chart: how each finding leads to outreach questions |
 
 A full write-up will be in the final report.
+
+### Report figures
+
+| Figure | What it shows | Notebook | File |
+|--------|---------------|----------|------|
+| 1 | Weighted rates by mental health and race | p2_04 | `results/health_equity/mental_health_and_race_rates.png` |
+| 2 | Significant adjusted odds ratios | p2_03 | `results/inference/significant_odds_ratios.png` |
+| 3 | Rates by race and ethnicity | p2_04 | `results/health_equity/race_and_ethnicity_rates.png` |
+| 4 | Rates by age and insurance | p2_04 | `results/health_equity/age_rates.png`, `results/health_equity/insurance_rates.png` |
+| 5 | Adjusted race odds ratios | p2_04 | `results/health_equity/adjusted_race_forest.png` |
+| 6 | Weighted vs unweighted odds ratios | p2_03 | `results/inference/weighted_vs_unweighted_odds_ratios.png` |
 
 ---
 
@@ -189,6 +203,18 @@ A full write-up will be in the final report.
 | Vector store | Chroma | Stores the passages and finds the closest matches |
 | Generator | gpt-oss-120b on Groq | Picks and words the outreach questions from the retrieved passages |
 | Judge | Gemini 3.5 Flash-Lite (Google AI Studio) | Grades retrieved passages for relevance and support |
+
+## Submission Checklist
+
+- [x] **requirements.txt:** installs on Python 3.11 or 3.12; NumPy is pinned below 2 because pandas 2.1.4 needs it.
+- [ ] **Relative paths:** notebooks find the repo root themselves. One saved output in `p1_04b_explainability_fairness` still prints an absolute path.
+- [x] **Keys:** no API keys or credentials in the repo. The Phase 1 RAG notebook reads keys from environment variables.
+- [x] **Unused code:** unused notebooks and scripts removed; the Phase 2 notebooks import only what they use.
+- [x] **Data access:** MEPS public use files from AHRQ, downloaded by the scripts in `src/` and not stored in the repo (see Data).
+- [ ] **No person IDs:** saved outputs in `02_eda` and `p1_03_modeling` still show `DUPERSID` values.
+- [x] **Attributions:** data from AHRQ MEPS; literature references in `p2_04_health_equity_analysis`; a cited source for every outreach question in `question_bank.csv`; AI tools listed above.
+
+---
 
 ## License
 
