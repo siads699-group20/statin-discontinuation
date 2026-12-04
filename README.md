@@ -51,7 +51,6 @@ Phase 1 work stays in the repo for transparency.
 ├── data/           ← MEPS data is not pushed to GitHub (blocked in .gitignore)
 │   └── rag/        ← Phase 1 RAG files: corpus inventory, test queries, golden dataset, judge results
 ├── images/         ← figures used in docs
-├── poster/         ← interactive HTML poster (coming soon)
 ├── models/         ← saved Phase 1 models
 ├── notebooks/      ← Jupyter notebooks, numbered in run order
 ├── report/         ← final report
@@ -84,7 +83,7 @@ We use public **MEPS (Medical Expenditure Panel Survey)** data from the Agency f
 
 - The data is **not stored in this repo**.
 - The download script saves files to `data/raw/` on your computer. These files are never edited.
-- To protect MEPS participant privacy, we do not publish MEPS person IDs (`DUPERSID`) or any row-level MEPS data.
+- MEPS person IDs (`DUPERSID`) are being removed from saved notebook outputs.
 
 | File | What it holds | Year(s) |
 |------|---------------|---------|
@@ -159,7 +158,7 @@ The health equity outputs are in `results/health_equity/`:
 | `*_rates.png`, `adjusted_race_forest.png`, `race_disparities_two_panel.png` | Charts of the rates and odds ratios above (`mental_health_and_race_rates.png` also uses the mental health rates from `results/inference/`) |
 | `findings_to_questions.png` | Presentation chart: how each finding leads to outreach questions |
 
-A full write-up will be in the final report.
+A full write-up is in the final report.
 
 ### Report figures
 
