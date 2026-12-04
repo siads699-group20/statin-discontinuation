@@ -193,7 +193,7 @@ A full write-up is in the final report.
 
 **Development helpers:** the team used Claude and Claude Code for explaining concepts, brainstorming, and cleaning or optimizing code.
 
-**AI inside the project:** only the Phase 1 RAG notebook (`p1_05_rag`) used AI models. Phase 2 uses no AI in its outputs; the outreach question bank is hand-picked.
+**AI inside the project:** only the Phase 1 RAG notebook (`p1_05_rag`) used AI models. Phase 1 is out of scope for the final analysis and stays in the repo for transparency. Phase 2 uses no AI in its outputs; the outreach question bank is hand-picked.
 
 | Component | Tool | Purpose |
 |-----------|------|---------|
@@ -201,16 +201,6 @@ A full write-up is in the final report.
 | Vector store | Chroma | Stores the passages and finds the closest matches |
 | Generator | gpt-oss-120b on Groq | Picks and words the outreach questions from the retrieved passages |
 | Judge | Gemini 3.5 Flash-Lite (Google AI Studio) | Grades retrieved passages for relevance and support |
-
-## Submission Checklist
-
-- [x] **requirements.txt:** installs on Python 3.11 or 3.12; NumPy is pinned below 2 because pandas 2.1.4 needs it.
-- [x] **Relative paths:** notebooks find the repo root themselves; no saved output prints an absolute path.
-- [x] **Keys:** no API keys or credentials in the repo. The Phase 1 RAG notebook reads keys from environment variables.
-- [x] **Unused code:** unused notebooks and scripts removed; the Phase 2 notebooks import only what they use.
-- [x] **Data access:** MEPS public use files from AHRQ, downloaded by the scripts in `src/` and not stored in the repo (see Data).
-- [ ] **No person IDs:** saved outputs in `02_eda` and `p1_03_modeling` still show `DUPERSID` values.
-- [x] **Attributions:** data from AHRQ MEPS; literature references in `p2_04_health_equity_analysis`; a cited source for every outreach question in `question_bank.csv`; AI tools listed above.
 
 ---
 
