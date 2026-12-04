@@ -27,8 +27,8 @@ A population-level study of which factors are associated with stopping statins i
 
 ## Deliverables
 
-- **Final report:** the full methods, findings, and limitations. It will be in `report/`.
-- **Interactive poster:** an HTML poster used for the presentation. Its five tabs cover the summary, associations, subgroups, outreach questions, and methods and limitations. It presents the findings; it is not a working app. *(Coming soon: link and folder.)*
+- **Final report:** the full methods, findings, and limitations (in `report/`).
+- **Poster:** a one-page poster (PDF) that summarizes the project's questions, data, methods, key findings and outreach questions (in `report/`)
 
 ---
 
