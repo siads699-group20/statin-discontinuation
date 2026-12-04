@@ -207,7 +207,7 @@ A full write-up will be in the final report.
 ## Submission Checklist
 
 - [x] **requirements.txt:** installs on Python 3.11 or 3.12; NumPy is pinned below 2 because pandas 2.1.4 needs it.
-- [ ] **Relative paths:** notebooks find the repo root themselves. One saved output in `p1_04b_explainability_fairness` still prints an absolute path.
+- [x] **Relative paths:** notebooks find the repo root themselves; no saved output prints an absolute path.
 - [x] **Keys:** no API keys or credentials in the repo. The Phase 1 RAG notebook reads keys from environment variables.
 - [x] **Unused code:** unused notebooks and scripts removed; the Phase 2 notebooks import only what they use.
 - [x] **Data access:** MEPS public use files from AHRQ, downloaded by the scripts in `src/` and not stored in the repo (see Data).
@@ -218,4 +218,6 @@ A full write-up will be in the final report.
 
 ## License
 
-TODO: to be decided by the team.
+The code in this repository is released under the [MIT License](LICENSE).
+
+The raw MEPS files are not included in this repository. Some saved notebook outputs and model files contain de-identified, MEPS-derived person-level data; MEPS public use files are available from AHRQ at https://meps.ahrq.gov.
