@@ -53,7 +53,7 @@ Phase 1 work stays in the repo for transparency.
 ├── images/         ← figures used in docs
 ├── models/         ← saved Phase 1 models
 ├── notebooks/      ← Jupyter notebooks, numbered in run order
-├── report/         ← final report
+├── report/         ← final report and poster
 ├── results/        ← metrics and charts
 │   ├── inference/  ← Phase 2 inference outputs
 │   └── health_equity/ ← Phase 2 health equity outputs
@@ -83,7 +83,6 @@ We use public **MEPS (Medical Expenditure Panel Survey)** data from the Agency f
 
 - The data is **not stored in this repo**.
 - The download script saves files to `data/raw/` on your computer. These files are never edited.
-- MEPS person IDs (`DUPERSID`) are being removed from saved notebook outputs.
 
 | File | What it holds | Year(s) |
 |------|---------------|---------|
