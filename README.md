@@ -195,13 +195,6 @@ A full write-up is in the final report.
 
 **AI inside the project:** only the Phase 1 RAG notebook (`p1_05_rag`) used AI models. Phase 1 is out of scope for the final analysis and stays in the repo for transparency. Phase 2 uses no AI in its outputs; the outreach question bank is hand-picked.
 
-| Component | Tool | Purpose |
-|-----------|------|---------|
-| Embeddings | BAAI/bge-small-en-v1.5 (Hugging Face, runs locally) | Turns guidance passages into vectors for search |
-| Vector store | Chroma | Stores the passages and finds the closest matches |
-| Generator | gpt-oss-120b on Groq | Picks and words the outreach questions from the retrieved passages |
-| Judge | Gemini 3.5 Flash-Lite (Google AI Studio) | Grades retrieved passages for relevance and support |
-
 ---
 
 ## License
