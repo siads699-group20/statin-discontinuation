@@ -250,3 +250,4 @@ CLAUDE.md
 
 # Teammate inference output, kept local until the source notebook is pushed
 results/inference_odds_ratios.csv
+.DS_Store
