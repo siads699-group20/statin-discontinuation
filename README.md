@@ -125,6 +125,7 @@ python --version
 2. **Install packages**
    ```
    pip install -r requirements.txt
+   pip install jupyter
    ```
 3. **Run the notebooks in order:**
    - `notebooks/01_run_pipeline.ipynb` runs the MEPS download, person-round linkage, and cohort/label scripts, then shows their summary outputs.
@@ -155,7 +156,6 @@ The health equity outputs are in `results/health_equity/`:
 | `adjusted_race_odds_ratios.csv` | Race odds ratios vs Non-Hispanic White from the final weighted model, with event counts |
 | `literature_comparison.csv` | Direction of our adjusted associations compared with published findings |
 | `*_rates.png`, `adjusted_race_forest.png`, `race_disparities_two_panel.png` | Charts of the rates and odds ratios above (`mental_health_and_race_rates.png` also uses the mental health rates from `results/inference/`) |
-| `findings_to_questions.png` | Presentation chart: how each finding leads to outreach questions |
 
 A full write-up is in the final report.
 
@@ -192,13 +192,22 @@ A full write-up is in the final report.
 ## Use of AI Tools
 
 **Development aids (Phases 1 and 2)**
-- **ChatGPT and Claude:** brainstorming, benchmarking, technical exploration, report review, and citation checking
-- **Claude Code:** coding, assertions, validation, and debugging
-- **Grammarly:** documentation refinement
 
-**AI as an experiment (Phase 1 only)**
-- The RAG notebook (`p1_05_rag`) tested AI-generated outreach questions, using `gpt-oss-120b` to generate questions and `gemini-3.5-flash-lite` to judge passage relevance.
-- In Phase 2, this was replaced with a question bank selected and reviewed by the team. At least one question was first drafted by the Phase 1 language model.
+| Tool | Model / version | Used for |
+|---|---|---|
+| ChatGPT | GPT-6.2 | Brainstorming, benchmarking, technical exploration |
+| Claude | Opus 5.5 | Brainstorming, benchmarking, technical exploration, report review, citation checking |
+| Grammarly | v1.2 | Documentation refinement |
+| Claude Code | Opus 5.5 | Coding, assertions, validation, debugging |
+
+**AI as an experiment (Phase 1 only, `p1_05_rag`)**
+
+| Tool | Model | Used for |
+|---|---|---|
+| Groq | gpt-oss-120b | RAG outreach question generator |
+| Google AI Studio | gemini-3.5-flash-lite | RAG relevance judge |
+
+In Phase 2, the RAG pipeline was replaced with a question bank selected and reviewed by the team. At least one question was first drafted by the Phase 1 language model.
 
 Final statistical estimates come from statistical analysis, not language models. The team is responsible for all methods, findings, and deliverables.
 
