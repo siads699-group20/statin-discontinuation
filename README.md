@@ -191,9 +191,16 @@ A full write-up is in the final report.
 
 ## Use of AI Tools
 
-**Development helpers:** the team used Claude and Claude Code for explaining concepts, brainstorming, and cleaning or optimizing code.
+**Development aids (Phases 1 and 2)**
+- **ChatGPT and Claude:** brainstorming, benchmarking, technical exploration, report review, and citation checking
+- **Claude Code:** coding, assertions, validation, and debugging
+- **Grammarly:** documentation refinement
 
-**AI inside the project:** only the Phase 1 RAG notebook (`p1_05_rag`) used AI models. Phase 1 is out of scope for the final analysis and stays in the repo for transparency. Phase 2 uses no AI in its outputs; the outreach question bank is hand-picked.
+**AI as an experiment (Phase 1 only)**
+- The RAG notebook (`p1_05_rag`) tested AI-generated outreach questions, using `gpt-oss-120b` to generate questions and `gemini-3.5-flash-lite` to judge passage relevance.
+- In Phase 2, this was replaced with a question bank selected and reviewed by the team. At least one question was first drafted by the Phase 1 language model.
+
+Final statistical estimates come from statistical analysis, not language models. The team is responsible for all methods, findings, and deliverables.
 
 ---
 
