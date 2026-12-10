@@ -1,6 +1,6 @@
 ![Statin outreach healthcare analytics banner](<Statin outreach healthcare analytics banner.png>)
 
-**University of Michigan. Master of Applied Data Science. SIADS 699 Capstone**<br>
+**University of Michigan. Master of Applied Data Science. SIADS 699 Capstone. Fall 2026**.<br>
 **The Guardians of the Statinverse:** Maria Febus, Christopher Halvonik, Joseph Ferry, Zhiwei Huang
 
 
